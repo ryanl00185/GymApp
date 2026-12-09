@@ -2,17 +2,29 @@ name: CI
 
 on:
   push:
-    branches: [main, development]
+    branches: [main, Development]
   pull_request:
-    branches: [main, development]
+    branches: [main, Development]
+  workflow_dispatch:
 
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-dotnet@v4
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Set up .NET 8
+        uses: actions/setup-dotnet@v4
         with:
           dotnet-version: "8.0.x"
-      - run: dotnet build tests/GymTrackerTests/GymTrackerTests.csproj
-      - run: dotnet test tests/GymTrackerTests/GymTrackerTests.csproj --no-build --verbosity normal
+
+      - name: Restore packages
+        run: dotnet restore tests/GymTest/GymTrackerTests.csproj
+
+      - name: Build
+        run: dotnet build tests/GymTest/GymTrackerTests.csproj --no-restore
+
+      - name: Run unit tests
+        run: dotnet test tests/GymTest/GymTrackerTests.csproj --no-build --verbosity normal
