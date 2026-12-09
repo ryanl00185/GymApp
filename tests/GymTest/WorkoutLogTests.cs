@@ -1,5 +1,5 @@
 using GymTracker;
-
+using Xunit;
 namespace GymTracker.Tests;
 
 //Unit tests for the WorkoutLog class.
