@@ -13,6 +13,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="../../src/GymTracker/GymTracker.csproj" />
+    <ProjectReference Include="../../src/GymTracker.csproj" />
   </ItemGroup>
 </Project>
