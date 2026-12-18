@@ -1,0 +1,34 @@
+
+name: 
+about: A feature or task for the backlog
+title: 
+labels: 
+
+
+User Story
+As a [type of user], I want [goal] so that [reason].
+
+Description
+What needs doing.
+
+Acceptance Criteria
+- [ ] Criterion 1
+- [ ] Criterion 2
+
+Definition of Ready (DoR)
+- [ ] User story is clear and understood
+- [ ] Acceptance criteria are written
+- [ ] Estimated (size label added)
+- [ ] Priority assigned
+- [ ] Dependencies identified
+- [ ] Assigned to a sprint/milestone
+
+Definition of Done (DoD)
+- [ ] Code written on a feature branch
+- [ ] Unit tests written and passing
+- [ ] CI pipeline passes
+- [ ] Pull request reviewed and merged into develop
+- [ ] Documentation/README updated if needed
+- [ ] Acceptance criteria all met
+
+Notes / Dependencies
