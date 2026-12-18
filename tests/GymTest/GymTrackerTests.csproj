@@ -13,6 +13,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="../../src/GymTracker/GymTracker.csproj" />
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../src/GymTracker.csproj" />
   </ItemGroup>
 </Project>
